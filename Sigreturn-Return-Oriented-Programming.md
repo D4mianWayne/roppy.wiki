@@ -33,10 +33,10 @@ b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x
 ```
 # Supported Registers
 
-* `i386`: ["gs",   "fs",  "es",  "ds",   "edi",  "esi", "ebp", "esp", "ebx",
+* `i386`: `["gs",   "fs",  "es",  "ds",   "edi",  "esi", "ebp", "esp", "ebx",
              "edx",  "ecx", "eax", "JUNK", "JUNK", "eip", "cs",  "eflags",
-             "JUNK", "ss",  "floa"]
-* `amd64` : ["uc_flags", "&uc", "uc_stack.ss_sp", "uc_stack.ss_flags", "uc_stack.ss_size",
+             "JUNK", "ss",  "floa"]`
+* `amd64` : `["uc_flags", "&uc", "uc_stack.ss_sp", "uc_stack.ss_flags", "uc_stack.ss_size",
                 "r8", "r9", "r10", "r11", "r12", "r13", "r14", "r15", "rdi", "rsi", "rbp",
                 "rbx", "rdx", "rax", "rcx", "rsp", "rip", "eflags", "csgsfs", "err", "trapno",
-                "oldmask", "cr2", "&fpstate", "__reserved", "sigmask"]
+                "oldmask", "cr2", "&fpstate", "__reserved", "sigmask"]`
