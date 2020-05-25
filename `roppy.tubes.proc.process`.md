@@ -2,15 +2,13 @@
 
 `roppy` allows you to spawn a local process and interact with it using `roppy.tubes.tube` which will allow you to send and receive the data.
 
-# `process(command, env=None, cwd=None, timeout=None, stdin=PIPE, stdout=PTY, stderr=STDOUT, preexec_fn = lambda: None, raw= True, closed_fds=True)`
+### `process(command, env=None, cwd=None, timeout=None, stdin=PIPE, stdout=PTY, stderr=STDOUT, preexec_fn = lambda: None, raw= True, closed_fds=True)`
 
 ```py
 >>> p = process("/bin/bash")
 [*] Successfully started process. PID - 33818
 ```
 This will spawn a process and PIPE it to the file descriptors which then can be used to PIPE and interact with it.
-
-# Sending and Receiving data
 
 ### `send(data, timeout)`
 To send data to the spawned process, we can use `send()`:-
