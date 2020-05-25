@@ -1,4 +1,4 @@
-# `roppy.tubes.proc.process - Spawning local process
+# `roppy.tubes.proc.process` - Spawning local process
 
 `roppy` allows you to spawn a local process and interact with it using `roppy.tubes.tube` which will allow you to send and receive the data.
 
