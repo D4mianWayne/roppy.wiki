@@ -11,6 +11,8 @@ You have to create an object by defining an architecture of the shellcodes you w
 >>> from roppy import *
 >>> # 32 bit shellcodes
 >>> sh = shellcode("i386")
+>>> # Similaryly, you can do
+>>> sh = shellcode("amd64")
 ```
 This will select the architecture `i386` and hence their associated shellcodes can be accessed by:-
 
