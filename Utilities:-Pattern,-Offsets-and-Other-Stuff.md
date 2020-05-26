@@ -15,6 +15,7 @@ This will generate a cyclic pattern compatible with `gef` which is based on de b
 'aaaaaaaabaaaaaaacaaaaaaadaaaaaaaeaaaaaaaf'
 ```
 
+
 #### `offset(string: str)`
 
 This will find the offset of a string
@@ -74,4 +75,20 @@ gef➤
 
 ```
 
+#### `log` 
+
+This will help you in logging stuff during exploitation.
+* INFO
+* WARN
+* DEBUG
+
+```py
+>>> from roppy import *
+>>> log.info("Hello World")
+[*] Hello World
+>>> log.error("Burnt")
+[ERROR] Burnt
+>>> log.warning("Burning")
+[WARN] Burning
+```
 
