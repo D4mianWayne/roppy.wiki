@@ -12,5 +12,5 @@ Table of Contents:-
 * Utilities
    * [Packing and Unpacking](https://github.com/D4mianWayne/roppy/wiki/Utilities:-Packing-and-Unpacking-Values)
    * [Pattern, Offset and Other Useful Stuffs](https://github.com/D4mianWayne/roppy/wiki/Utilities:-Pattern,-Offsets-and-Other-Stuff)
-* [Assemble and Disassemble(https://github.com/D4mianWayne/roppy/wiki/Assemble-and-Disassemble-Opcodes)
+* [Assemble and Disassemble](https://github.com/D4mianWayne/roppy/wiki/Assemble-and-Disassemble-Opcodes)
 
