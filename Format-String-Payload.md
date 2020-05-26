@@ -2,7 +2,9 @@
 
 The `roppy.libformatstr.core` helps you in creating format string payloads with hassle, it is based on Hellman's libformatstr. 
 
-### `fmtstr32(offset: int, writes: dict, start_len: int, pad: int)`
+## Module Members
+
+#### `fmtstr32(offset: int, writes: dict, start_len: int, pad: int)`
 
 This will create a payload for 32 bit architecture binaries, writes are the dict values, with key being the address to overwrite and value being the contents to overwrite the key with.
 
@@ -32,7 +34,7 @@ b'%4907c%10$nA\x18\x10`\x00'
 
 ```
 
-### `fmtstr64(offset: int, writes: dict, start_len: int, pad: int)`
+#### `fmtstr64(offset: int, writes: dict, start_len: int, pad: int)`
 
 This will create a payload for 64 bit architecture binaries, writes are the dict values, with key being the address to overwrite and value being the contents to overwrite the key with.
 
